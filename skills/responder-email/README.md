@@ -64,14 +64,14 @@ e ocupada escreve: direto, gentil, sem enrolação.
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **responder-email**, ou digite `/responder-email` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **responder-email**, ou digite `@responder-email` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/responder-email Responda este e-mail:
+@responder-email Responda este e-mail:
 "Professor, boa tarde. Perdi a prova P1 de Topografia na quarta porque estava doente. Tenho atestado.
 Posso fazer substitutiva? Quando seria? Obrigada, Mariana (aluna fictícia)"
 ```
@@ -81,6 +81,6 @@ Posso fazer substitutiva? Quando seria? Obrigada, Mariana (aluna fictícia)"
 ## Outros jeitos de usar
 
 - Agora uma versão em que eu nego, porque o prazo do atestado já passou.
-- /responder-email (cole o e-mail) Quero dizer que sim, mas só na semana que vem.
+- @responder-email (cole o e-mail) Quero dizer que sim, mas só na semana que vem.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

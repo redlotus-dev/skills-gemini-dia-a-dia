@@ -61,14 +61,14 @@ certo, e não palavra por palavra.
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **traduzir**, ou digite `/traduzir` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **traduzir**, ou digite `@traduzir` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/traduzir Passe para o inglês, para enviar a uma revista: "Este estudo avaliou a produtividade de soja
+@traduzir Passe para o inglês, para enviar a uma revista: "Este estudo avaliou a produtividade de soja
 sob três manejos de irrigação por gotejamento em Latossolo Vermelho, durante duas safras. O manejo com
 reposição de 75% da evapotranspiração reduziu o consumo de água em 18% sem perda significativa de produtividade."
 ```
@@ -77,6 +77,6 @@ reposição de 75% da evapotranspiração reduziu o consumo de água em 18% sem 
 
 ## Outros jeitos de usar
 
-- /traduzir Responda em espanhol a este e-mail de um colega da Argentina: (cole o e-mail)
+- @traduzir Responda em espanhol a este e-mail de um colega da Argentina: (cole o e-mail)
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

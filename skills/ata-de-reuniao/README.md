@@ -76,14 +76,14 @@ Depois da ata, em separado: "Pontos para conferir antes de circular", com as dú
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **ata-de-reuniao**, ou digite `/ata-de-reuniao` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **ata-de-reuniao**, ou digite `@ata-de-reuniao` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/ata-de-reuniao Reunião do conselho de departamento (fictícia), 25/11.
+@ata-de-reuniao Reunião do conselho de departamento (fictícia), 25/11.
 presentes: Ana, Bruno, Carla, Diego
 - compra do novo GPS: aprovado, Bruno faz 3 orçamentos
 - visita técnica do 6º sem: falta ônibus, Carla vê com a diretoria
@@ -95,6 +95,6 @@ presentes: Ana, Bruno, Carla, Diego
 
 ## Outros jeitos de usar
 
-- /ata-de-reuniao (anexe a transcrição da reunião) Só a tabela de encaminhamentos.
+- @ata-de-reuniao (anexe a transcrição da reunião) Só a tabela de encaminhamentos.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

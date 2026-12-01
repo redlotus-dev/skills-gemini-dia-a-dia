@@ -87,14 +87,14 @@ direitos autorais e não é citado.
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **escrita-humana**, ou digite `/escrita-humana` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **escrita-humana**, ou digite `@escrita-humana` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/escrita-humana Deixe menos robótico: "No cenário dinâmico atual, é fundamental destacar que a entrega
+@escrita-humana Deixe menos robótico: "No cenário dinâmico atual, é fundamental destacar que a entrega
 do relatório final, um marco crucial em sua jornada acadêmica, deverá ocorrer impreterivelmente até 12/12,
 às 23h59, via Moodle. Não se trata apenas de um prazo, mas de uma oportunidade de crescimento."
 ```
@@ -103,6 +103,6 @@ do relatório final, um marco crucial em sua jornada acadêmica, deverá ocorrer
 
 ## Outros jeitos de usar
 
-- Use depois de outra skill: "/escrita-humana revise o e-mail que você acabou de escrever."
+- Use depois de outra skill: "@escrita-humana revise o e-mail que você acabou de escrever."
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

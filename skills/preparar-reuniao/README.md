@@ -61,14 +61,14 @@ Cabe numa página. Frases curtas.
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **preparar-reuniao**, ou digite `/preparar-reuniao` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **preparar-reuniao**, ou digite `@preparar-reuniao` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/preparar-reuniao Tenho reunião de 30 min com a coordenação do curso para propor que a disciplina de
+@preparar-reuniao Tenho reunião de 30 min com a coordenação do curso para propor que a disciplina de
 Estatística passe a usar planilhas em vez de calculadora nas provas.
 ```
 
@@ -76,6 +76,6 @@ Estatística passe a usar planilhas em vez de calculadora nas provas.
 
 ## Outros jeitos de usar
 
-- /preparar-reuniao (anexe a convocação e o relatório) Vou só participar; quero sair com o prazo definido.
+- @preparar-reuniao (anexe a convocação e o relatório) Vou só participar; quero sair com o prazo definido.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

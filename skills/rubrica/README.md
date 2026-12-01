@@ -64,14 +64,14 @@ corrige mais rápido e com mais justiça, e ao aluno, que sabe o que se espera d
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **rubrica**, ou digite `/rubrica` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **rubrica**, ou digite `@rubrica` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/rubrica Seminário em grupo de 15 minutos sobre uma praga da cana-de-açúcar: identificação,
+@rubrica Seminário em grupo de 15 minutos sobre uma praga da cana-de-açúcar: identificação,
 dano econômico e controle.
 ```
 
@@ -79,6 +79,6 @@ dano econômico e controle.
 
 ## Outros jeitos de usar
 
-- /rubrica (cole o enunciado do trabalho) O que mais pesa é a análise dos dados.
+- @rubrica (cole o enunciado do trabalho) O que mais pesa é a análise dos dados.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

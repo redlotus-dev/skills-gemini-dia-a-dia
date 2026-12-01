@@ -63,14 +63,14 @@ Tom: direto e cordial. Critique o trabalho, nunca a pessoa. Nada de elogio vazio
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **parecer**, ou digite `/parecer` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **parecer**, ou digite `@parecer` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/parecer Avaliação de resumo para congresso (fictício). Resumo: "Avaliamos 3 doses de nitrogênio em milho
+@parecer Avaliação de resumo para congresso (fictício). Resumo: "Avaliamos 3 doses de nitrogênio em milho
 num experimento de 1 ano. A dose maior aumentou a produtividade. Recomendamos a dose maior para todos os
 produtores." Minhas anotações: só um ano e um local; não tem análise estatística; conclusão generaliza demais.
 ```
@@ -79,6 +79,6 @@ produtores." Minhas anotações: só um ano e um local; não tem análise estat�
 
 ## Outros jeitos de usar
 
-- /parecer (anexe o TCC) Banca de TCC. Minhas anotações: (cole). Prepare também perguntas para a arguição.
+- @parecer (anexe o TCC) Banca de TCC. Minhas anotações: (cole). Prepare também perguntas para a arguição.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

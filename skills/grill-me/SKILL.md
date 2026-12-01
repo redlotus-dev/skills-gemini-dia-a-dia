@@ -1,6 +1,6 @@
 ---
 name: grill-me
-description: Entrevista a pessoa, em rodadas de perguntas, sobre um plano, um pedido, um documento ou uma skill, até os dois entenderem a mesma coisa. Use quando a pessoa digitar /grill-me, pedir "me sabatine", "me faça perguntas antes" ou quiser planejar algo antes de escrever.
+description: Entrevista a pessoa, em rodadas de perguntas, sobre um plano, um pedido, um documento ou uma skill, até os dois entenderem a mesma coisa. Use quando a pessoa digitar @grill-me, pedir "me sabatine", "me faça perguntas antes" ou quiser planejar algo antes de escrever.
 ---
 
 # grill-me (em português)

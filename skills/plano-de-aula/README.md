@@ -66,14 +66,14 @@ fazer no fim, depois no caminho.
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **plano-de-aula**, ou digite `/plano-de-aula` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **plano-de-aula**, ou digite `@plano-de-aula` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/plano-de-aula Aula de 100 minutos sobre "curva de crescimento de bovinos de corte" para o 5º semestre
+@plano-de-aula Aula de 100 minutos sobre "curva de crescimento de bovinos de corte" para o 5º semestre
 de Zootecnia, 40 alunos, sala com projetor.
 ```
 
@@ -81,7 +81,7 @@ de Zootecnia, 40 alunos, sala com projetor.
 
 ## Outros jeitos de usar
 
-- Teste: mande só "/plano-de-aula Aula sobre solos". Ela pergunta o que falta antes de escrever?
-- /plano-de-aula (anexe a ementa) Monte a aula da semana 3.
+- Teste: mande só "@plano-de-aula Aula sobre solos". Ela pergunta o que falta antes de escrever?
+- @plano-de-aula (anexe a ementa) Monte a aula da semana 3.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

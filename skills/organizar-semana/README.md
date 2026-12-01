@@ -62,14 +62,14 @@ Regras: seja realista. Se não cabe na semana, diga o que não cabe, em vez de l
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **organizar-semana**, ou digite `/organizar-semana` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **organizar-semana**, ou digite `@organizar-semana` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/organizar-semana Minha semana: corrigir 40 relatórios (entrega das notas sexta); parecer de artigo (prazo dia 20);
+@organizar-semana Minha semana: corrigir 40 relatórios (entrega das notas sexta); parecer de artigo (prazo dia 20);
 preparar aula de quinta; responder 25 e-mails; reunião de colegiado terça 14h; reunir orientandos;
 revisar projeto de pesquisa (prazo segunda que vem); comprar reagentes do laboratório.
 ```

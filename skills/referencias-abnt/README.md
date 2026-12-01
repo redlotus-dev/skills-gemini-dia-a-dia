@@ -63,14 +63,14 @@ Modelos da NBR 6023:2018 (resumidos):
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **referencias-abnt**, ou digite `/referencias-abnt` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **referencias-abnt**, ou digite `@referencias-abnt` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/referencias-abnt
+@referencias-abnt
 silva, j. manejo de solos tropicais. 3 ed. editora agro, 2019
 PEREIRA, Ana; SOUZA, B. Irrigação por gotejamento em citros. Revista Brasileira de Fruticultura, v.41, 2020
 https://www.embrapa.br/solos (acesso hoje)
@@ -80,6 +80,6 @@ https://www.embrapa.br/solos (acesso hoje)
 
 ## Outros jeitos de usar
 
-- /referencias-abnt Como cito, no texto, um livro com quatro autores?
+- @referencias-abnt Como cito, no texto, um livro com quatro autores?
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

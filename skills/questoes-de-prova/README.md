@@ -64,14 +64,14 @@ dissertativas, o que uma boa resposta precisa conter, em tópicos.
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **questoes-de-prova**, ou digite `/questoes-de-prova` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **questoes-de-prova**, ou digite `@questoes-de-prova` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/questoes-de-prova Crie 3 questões de múltipla escolha e 1 dissertativa sobre este texto: "A fotossíntese
+@questoes-de-prova Crie 3 questões de múltipla escolha e 1 dissertativa sobre este texto: "A fotossíntese
 ocorre nos cloroplastos. Na fase clara, a energia luminosa quebra a água e libera O₂; na fase escura (ciclo de
 Calvin), o CO₂ é fixado e vira açúcar, usando o ATP e o NADPH da fase clara."
 ```
@@ -80,6 +80,6 @@ Calvin), o CO₂ é fixado e vira açúcar, usando o ATP e o NADPH da fase clara
 
 ## Outros jeitos de usar
 
-- /questoes-de-prova (anexe sua apostila em PDF) 5 questões de nível médio sobre o capítulo 2.
+- @questoes-de-prova (anexe sua apostila em PDF) 5 questões de nível médio sobre o capítulo 2.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.

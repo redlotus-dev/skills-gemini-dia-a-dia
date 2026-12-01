@@ -18,7 +18,7 @@ grill-me
 **Descrição**
 
 ````text
-Entrevista a pessoa, em rodadas de perguntas, sobre um plano, um pedido, um documento ou uma skill, até os dois entenderem a mesma coisa. Use quando a pessoa digitar /grill-me, pedir "me sabatine", "me faça perguntas antes" ou quiser planejar algo antes de escrever.
+Entrevista a pessoa, em rodadas de perguntas, sobre um plano, um pedido, um documento ou uma skill, até os dois entenderem a mesma coisa. Use quando a pessoa digitar @grill-me, pedir "me sabatine", "me faça perguntas antes" ou quiser planejar algo antes de escrever.
 ---
 
 # grill-me (em português)
@@ -71,21 +71,21 @@ Adaptada para o português de *grill-me* e *grilling*, de Matt Pocock (github.co
 
 ## Como chamar
 
-Numa conversa nova do Gemini, digite **/** e escolha **grill-me**, ou digite `/grill-me` seguido do pedido.
+Numa conversa nova do Gemini, digite **@** e escolha **grill-me**, ou digite `@grill-me` seguido do pedido.
 
 ## Exemplo
 
 Cole na conversa:
 
 ```text
-/grill-me Quero criar uma skill que transforme a ementa da minha disciplina no cronograma do semestre.
+@grill-me Quero criar uma skill que transforme a ementa da minha disciplina no cronograma do semestre.
 ```
 
 **Confira na resposta:** Fez perguntas em rodadas, poucas por vez, com uma recomendação para cada? Ao final, resumiu o que entendeu antes de escrever?
 
 ## Outros jeitos de usar
 
-- /grill-me Vou propor uma disciplina optativa nova. Me sabatine antes de eu escrever a proposta.
+- @grill-me Vou propor uma disciplina optativa nova. Me sabatine antes de eu escrever a proposta.
 - Use a conversa como rascunho da sua própria skill.
 
 Os nomes e dados dos exemplos são inventados. Não cole nome de aluno com nota, CPF, número de matrícula ou dado de saúde.
