@@ -1,27 +1,23 @@
 # Skills do Gemini para o dia a dia acadêmico
 
 Vinte skills prontas para o Gemini, para professores, pesquisadores e equipes de secretaria. Cada skill é uma pasta com
-um arquivo `SKILL.md` (as instruções) e um `README.md` com exemplos de como chamar.
-
-## Como baixar
-
-- **Uma skill:** abra a pasta [zips](zips), clique no `.zip` da skill e depois no botão de download (seta para baixo, à
-  direita).
-- **Todas:** botão verde **Code › Download ZIP**, no alto desta página. Descompacte; os `.zip` prontos estão na pasta
-  `zips`.
+um `README.md` com o texto para colar no Gemini e exemplos de como chamar, e o `SKILL.md` original.
 
 ## Como instalar no Gemini
 
-1. Em [gemini.google.com](https://gemini.google.com), no menu da esquerda: **Personalizar** (ou **Mais**) › **Skills**.
-2. **Criar › Enviar** e escolha o `.zip` da skill.
-3. Confira o nome e a descrição e clique em **Salvar**.
-4. Numa conversa nova, digite **/** e escolha a skill. Ou digite o nome direto: `/responder-email` seguido do pedido.
+O Gemini não aceita arquivo de skill: você cria a skill e cola o texto. Leva um minuto por skill.
 
-**Se o botão Enviar não aparecer:** em **Criar › Criar manualmente**, copie o nome e a descrição (as linhas do topo do
-`SKILL.md`) e cole o resto do arquivo nas instruções.
+1. Na tabela abaixo, clique no nome da skill. A página dela tem três blocos: **Nome**, **Descrição** e **Instruções**.
+2. Em [gemini.google.com](https://gemini.google.com), abra **Habilidades › Criar** (no menu da esquerda, em
+   **Personalizar** ou **Mais**).
+3. Copie cada bloco para o campo de mesmo nome. O botão de copiar fica no canto de cada bloco.
+4. Clique em **Criar**.
+5. Numa conversa nova, digite **/** e escolha a skill. Ou digite o nome direto: `/responder-email` seguido do pedido.
 
-**Se a sua conta não tiver Skills:** abra o `SKILL.md`, copie tudo, cole como primeira mensagem de uma conversa nova e
-escreva "Siga as instruções acima nesta conversa". Na mensagem seguinte, faça o pedido.
+**Se a sua conta não tiver Habilidades:** copie o bloco **Instruções**, cole como primeira mensagem de uma conversa nova
+e escreva "Siga as instruções acima nesta conversa". Na mensagem seguinte, faça o pedido.
+
+**Para guardar tudo no computador:** botão verde **Code › Download ZIP**, no alto desta página.
 
 ## As 20 skills
 
